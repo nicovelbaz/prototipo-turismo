@@ -1,7 +1,7 @@
 .footer{
     padding: 4rem;
     display: grid;
-    grid-template-areas: "f-2 f-3 f-1 f-4";
+    grid-template-areas: "f-2 f-3 f-1 f-4" "pie pie pie pie";
     grid-template-columns: 1fr 1fr 2fr .5fr;
     grid-template-rows: 1fr;
 
@@ -9,6 +9,7 @@
         grid-area: f-1;
         padding: 2rem;
         display: flex;
+        flex-direction: column;
         justify-content: center;
         align-items: center;
         p{
@@ -43,7 +44,6 @@
             }
         }
     }
-
     .f-3{
         grid-area: f-3;
         display: flex;
@@ -98,6 +98,31 @@
               }
             }
             
+        }
+    }
+
+    .pie-pagina{
+        grid-area: pie;
+        padding-top: 3rem;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        p {
+            font-size: 1rem;
+            font-weight: 300;
+            transition: all .2s ease-in-out;
+            small{
+            font-size: 1rem;
+            align-items: end;
+            color: rgba(40, 123, 162, 0.8);
+                a{
+                    text-decoration: none;
+                    color: rgba(40, 123, 162, 0.8);
+                }
+            }
+            &:hover{
+                font-weight: 500;
+            }
         }
     }
 }

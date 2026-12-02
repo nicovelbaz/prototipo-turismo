@@ -139,8 +139,7 @@ html {
   grid-area: i7;
 }
 .main .s-hero .hero-img img {
-  -o-object-fit: cover;
-     object-fit: cover;
+  object-fit: cover;
   height: 100%;
   width: 100%;
 }
@@ -194,8 +193,7 @@ html {
 }
 .main .s-hero .hero-titulo .div-accion button a .material-symbols-outlined {
   font-size: 3rem;
-  -o-object-fit: cover;
-     object-fit: cover;
+  object-fit: cover;
 }
 .main .s-hero .hero-titulo .div-accion button {
   border: 5px solid white;
@@ -212,8 +210,7 @@ html {
   grid-template-areas: "c1 c2 c3 c4";
   grid-template-columns: 1fr 1.5fr 1fr 2fr;
   grid-template-rows: 1fr;
-  -moz-column-gap: 2rem;
-       column-gap: 2rem;
+  column-gap: 2rem;
   background: rgba(40, 123, 162, 0.1);
 }
 .main .s-confianza .c1 {
@@ -322,8 +319,7 @@ html {
   border-radius: 1rem;
 }
 .main .s-destacados .carousel .div-cards .card img {
-  -o-object-fit: cover;
-     object-fit: cover;
+  object-fit: cover;
   width: 50%;
   border-radius: 1rem 0 0 1rem;
 }
@@ -358,10 +354,8 @@ html {
   height: 100%;
 }
 .main .sec-eligenos .div-img img {
-  -o-object-fit: cover;
-     object-fit: cover;
-  -o-object-position: 0 10%;
-     object-position: 0 10%;
+  object-fit: cover;
+  object-position: 0 10%;
   height: 100%;
   width: 100%;
 }
@@ -440,8 +434,7 @@ html {
   border-radius: 1rem;
 }
 .main .s-tours .div-cards .card-tour img {
-  -o-object-fit: cover;
-     object-fit: cover;
+  object-fit: cover;
   height: 100%;
   width: 100%;
   border-radius: 1rem 1rem 0 0;
@@ -501,8 +494,7 @@ html {
   width: 100%;
 }
 .main .s-reserva .div-img img {
-  -o-object-fit: cover;
-     object-fit: cover;
+  object-fit: cover;
   height: 100%;
   width: 100%;
 }
@@ -556,10 +548,6 @@ html {
   color: white;
   font-size: 1.2rem;
 }
-.main .s-reserva .div-info .div-form form input::-moz-placeholder, .main .s-reserva .div-info .div-form form select::-moz-placeholder, .main .s-reserva .div-info .div-form form button::-moz-placeholder {
-  color: white;
-  font-size: 1.2rem;
-}
 .main .s-reserva .div-info .div-form form input::placeholder, .main .s-reserva .div-info .div-form form select::placeholder, .main .s-reserva .div-info .div-form form button::placeholder {
   color: white;
   font-size: 1.2rem;
@@ -568,9 +556,7 @@ html {
   background: rgb(40, 123, 162);
 }
 .main .s-reserva .div-info .div-form form select, .main .s-reserva .div-info .div-form form ::picker(select) {
-  -webkit-appearance: base-select;
-     -moz-appearance: base-select;
-          appearance: base-select;
+  appearance: base-select;
   border-radius: 0.5rem;
   border: none;
 }
@@ -685,7 +671,7 @@ html {
 .footer {
   padding: 4rem;
   display: grid;
-  grid-template-areas: "f-2 f-3 f-1 f-4";
+  grid-template-areas: "f-2 f-3 f-1 f-4" "pie pie pie pie";
   grid-template-columns: 1fr 1fr 2fr 0.5fr;
   grid-template-rows: 1fr;
 }
@@ -693,6 +679,7 @@ html {
   grid-area: f-1;
   padding: 2rem;
   display: flex;
+  flex-direction: column;
   justify-content: center;
   align-items: center;
 }
@@ -766,4 +753,30 @@ html {
 .footer .f-4 a .material-symbols-outlined:hover {
   font-variation-settings: "FILL" 1, "wght" 100, "GRAD" -25, "opsz" 24;
   color: rgba(40, 123, 162, 0.8);
-}/*# sourceMappingURL=style.css.map */
+}
+.footer .pie-pagina {
+  grid-area: pie;
+  padding-top: 3rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.footer .pie-pagina p {
+  font-size: 1rem;
+  font-weight: 300;
+  transition: all 0.2s ease-in-out;
+}
+.footer .pie-pagina p small {
+  font-size: 1rem;
+  align-items: end;
+  color: rgba(40, 123, 162, 0.8);
+}
+.footer .pie-pagina p small a {
+  text-decoration: none;
+  color: rgba(40, 123, 162, 0.8);
+}
+.footer .pie-pagina p:hover {
+  font-weight: 500;
+}
+
+/*# sourceMappingURL=style.css.map */
